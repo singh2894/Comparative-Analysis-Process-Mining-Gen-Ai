@@ -1,0 +1,16 @@
+{
+  "domestic": {
+    "n_cases": 10500,
+    "n_variants": 99,
+    "happy_path_share_pct": 43.98,
+    "share_top5_pct": 89.56000000000002,
+    "avg_rework": 0.11104761904761905
+  },
+  "international": {
+    "n_cases": 6449,
+    "n_variants": 753,
+    "happy_path_share_pct": 21.23,
+    "share_top5_pct": 45.269999999999996,
+    "avg_rework": 1.2273220654365018
+  }
+}

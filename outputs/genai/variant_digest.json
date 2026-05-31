@@ -1,0 +1,1140 @@
+{
+  "domestic": {
+    "n_cases": 10500,
+    "n_variants": 99,
+    "top_variants": [
+      {
+        "rank": 1,
+        "n_cases": 4618,
+        "share_pct": 43.98,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 7.04,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 2,
+        "n_cases": 2473,
+        "share_pct": 23.55,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration APPROVED by BUDGET OWNER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 10.23,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 3,
+        "n_cases": 1392,
+        "share_pct": 13.26,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 6.31,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 4,
+        "n_cases": 575,
+        "share_pct": 5.48,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by PRE_APPROVER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 7.31,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 5,
+        "n_cases": 345,
+        "share_pct": 3.29,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by ADMINISTRATION",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 11.1,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 6,
+        "n_cases": 188,
+        "share_pct": 1.79,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by ADMINISTRATION",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration APPROVED by BUDGET OWNER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 15.08,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 7,
+        "n_cases": 174,
+        "share_pct": 1.66,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by ADMINISTRATION",
+          "Declaration REJECTED by EMPLOYEE"
+        ],
+        "median_duration_d": 0.9,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 8,
+        "n_cases": 134,
+        "share_pct": 1.28,
+        "trace": [
+          "Declaration SAVED by EMPLOYEE"
+        ],
+        "median_duration_d": 0.0,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 9,
+        "n_cases": 77,
+        "share_pct": 0.73,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration REJECTED by SUPERVISOR",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 13.33,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 10,
+        "n_cases": 57,
+        "share_pct": 0.54,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by PRE_APPROVER",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by PRE_APPROVER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 11.01,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 11,
+        "n_cases": 49,
+        "share_pct": 0.47,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration REJECTED by SUPERVISOR",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration APPROVED by BUDGET OWNER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 15.79,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 12,
+        "n_cases": 40,
+        "share_pct": 0.38,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Declaration REJECTED by MISSING",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 14.06,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 13,
+        "n_cases": 36,
+        "share_pct": 0.34,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by ADMINISTRATION",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by ADMINISTRATION",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 13.6,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 14,
+        "n_cases": 31,
+        "share_pct": 0.3,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration REJECTED by SUPERVISOR",
+          "Declaration REJECTED by EMPLOYEE"
+        ],
+        "median_duration_d": 3.97,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 15,
+        "n_cases": 29,
+        "share_pct": 0.28,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by ADMINISTRATION",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by ADMINISTRATION",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration APPROVED by BUDGET OWNER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 19.01,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 16,
+        "n_cases": 22,
+        "share_pct": 0.21,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by SUPERVISOR",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 10.6,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 17,
+        "n_cases": 21,
+        "share_pct": 0.2,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Declaration REJECTED by MISSING"
+        ],
+        "median_duration_d": 0.81,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 18,
+        "n_cases": 20,
+        "share_pct": 0.19,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration REJECTED by BUDGET OWNER",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration APPROVED by BUDGET OWNER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 15.76,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 19,
+        "n_cases": 18,
+        "share_pct": 0.17,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by SUPERVISOR",
+          "Declaration REJECTED by EMPLOYEE"
+        ],
+        "median_duration_d": 1.28,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 20,
+        "n_cases": 14,
+        "share_pct": 0.13,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration REJECTED by BUDGET OWNER",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 11.13,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 21,
+        "n_cases": 11,
+        "share_pct": 0.1,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by ADMINISTRATION",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by ADMINISTRATION",
+          "Declaration REJECTED by EMPLOYEE"
+        ],
+        "median_duration_d": 16.88,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 22,
+        "n_cases": 10,
+        "share_pct": 0.1,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration APPROVED by BUDGET OWNER",
+          "Declaration REJECTED by SUPERVISOR",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration APPROVED by BUDGET OWNER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 23.69,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 23,
+        "n_cases": 8,
+        "share_pct": 0.08,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration REJECTED by BUDGET OWNER",
+          "Declaration REJECTED by EMPLOYEE"
+        ],
+        "median_duration_d": 3.35,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 24,
+        "n_cases": 8,
+        "share_pct": 0.08,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by PRE_APPROVER",
+          "Declaration REJECTED by SUPERVISOR",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by PRE_APPROVER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 11.58,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 25,
+        "n_cases": 8,
+        "share_pct": 0.08,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by PRE_APPROVER",
+          "Declaration REJECTED by EMPLOYEE"
+        ],
+        "median_duration_d": 0.22,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 26,
+        "n_cases": 7,
+        "share_pct": 0.07,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by PRE_APPROVER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Declaration REJECTED by MISSING",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by PRE_APPROVER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 24.06,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 27,
+        "n_cases": 6,
+        "share_pct": 0.06,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by ADMINISTRATION",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration REJECTED by SUPERVISOR",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 29.73,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 28,
+        "n_cases": 6,
+        "share_pct": 0.06,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration APPROVED by BUDGET OWNER",
+          "Declaration REJECTED by SUPERVISOR",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 16.64,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 29,
+        "n_cases": 6,
+        "share_pct": 0.06,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by SUPERVISOR",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by SUPERVISOR",
+          "Declaration REJECTED by EMPLOYEE"
+        ],
+        "median_duration_d": 13.71,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 30,
+        "n_cases": 5,
+        "share_pct": 0.05,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by ADMINISTRATION"
+        ],
+        "median_duration_d": 114.8,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 0.0
+      }
+    ]
+  },
+  "international": {
+    "n_cases": 6449,
+    "n_variants": 753,
+    "top_variants": [
+      {
+        "rank": 1,
+        "n_cases": 1369,
+        "share_pct": 21.23,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by ADMINISTRATION",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Start trip",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 55.17,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 2,
+        "n_cases": 624,
+        "share_pct": 9.68,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by ADMINISTRATION",
+          "Permit APPROVED by BUDGET OWNER",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Start trip",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration APPROVED by BUDGET OWNER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 65.22,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 3,
+        "n_cases": 361,
+        "share_pct": 5.6,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Start trip",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 49.24,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 4,
+        "n_cases": 311,
+        "share_pct": 4.82,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by ADMINISTRATION",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Start trip",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by ADMINISTRATION",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 66.06,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 5,
+        "n_cases": 254,
+        "share_pct": 3.94,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by PRE_APPROVER",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Start trip",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by PRE_APPROVER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 53.69,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 6,
+        "n_cases": 188,
+        "share_pct": 2.92,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by ADMINISTRATION",
+          "Permit APPROVED by BUDGET OWNER",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Start trip",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by ADMINISTRATION",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration APPROVED by BUDGET OWNER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 69.68,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 7,
+        "n_cases": 157,
+        "share_pct": 2.43,
+        "trace": [
+          "Start trip",
+          "End trip",
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by ADMINISTRATION",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 29.73,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 8,
+        "n_cases": 111,
+        "share_pct": 1.72,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled",
+          "Start trip",
+          "End trip"
+        ],
+        "median_duration_d": 416.25,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 9,
+        "n_cases": 94,
+        "share_pct": 1.46,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by ADMINISTRATION",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Start trip",
+          "End trip",
+          "Send Reminder",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 90.72,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 10,
+        "n_cases": 85,
+        "share_pct": 1.32,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by ADMINISTRATION",
+          "Permit APPROVED by SUPERVISOR",
+          "Permit FINAL_APPROVED by DIRECTOR",
+          "Start trip",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 93.33,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 11,
+        "n_cases": 79,
+        "share_pct": 1.22,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled",
+          "Start trip",
+          "End trip"
+        ],
+        "median_duration_d": 70.3,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 12,
+        "n_cases": 75,
+        "share_pct": 1.16,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration APPROVED by BUDGET OWNER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled",
+          "Start trip",
+          "End trip"
+        ],
+        "median_duration_d": 78.96,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 13,
+        "n_cases": 73,
+        "share_pct": 1.13,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by ADMINISTRATION",
+          "Start trip",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 27.79,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 14,
+        "n_cases": 62,
+        "share_pct": 0.96,
+        "trace": [
+          "Start trip",
+          "End trip",
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by ADMINISTRATION",
+          "Permit APPROVED by BUDGET OWNER",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration APPROVED by BUDGET OWNER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 31.73,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 15,
+        "n_cases": 62,
+        "share_pct": 0.96,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by ADMINISTRATION",
+          "Permit APPROVED by BUDGET OWNER",
+          "Permit APPROVED by SUPERVISOR",
+          "Permit FINAL_APPROVED by DIRECTOR",
+          "Start trip",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration APPROVED by BUDGET OWNER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 87.63,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 16,
+        "n_cases": 50,
+        "share_pct": 0.78,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by ADMINISTRATION",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Start trip",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by ADMINISTRATION",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by ADMINISTRATION",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 70.24,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 17,
+        "n_cases": 46,
+        "share_pct": 0.71,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by ADMINISTRATION",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Start trip",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration APPROVED by BUDGET OWNER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 81.19,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 18,
+        "n_cases": 45,
+        "share_pct": 0.7,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by SUPERVISOR",
+          "Permit FINAL_APPROVED by DIRECTOR",
+          "Start trip",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by SUPERVISOR",
+          "Declaration FINAL_APPROVED by DIRECTOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 94.96,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 19,
+        "n_cases": 42,
+        "share_pct": 0.65,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by ADMINISTRATION",
+          "Permit APPROVED by BUDGET OWNER",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Start trip",
+          "End trip",
+          "Send Reminder",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration APPROVED by BUDGET OWNER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 106.52,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 20,
+        "n_cases": 41,
+        "share_pct": 0.64,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by ADMINISTRATION",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Start trip",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by ADMINISTRATION",
+          "Declaration REJECTED by EMPLOYEE"
+        ],
+        "median_duration_d": 54.08,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 21,
+        "n_cases": 40,
+        "share_pct": 0.62,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by ADMINISTRATION",
+          "Start trip",
+          "End trip",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 23.66,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 22,
+        "n_cases": 40,
+        "share_pct": 0.62,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by ADMINISTRATION",
+          "Permit APPROVED by BUDGET OWNER",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Start trip",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by ADMINISTRATION",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by ADMINISTRATION",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration APPROVED by BUDGET OWNER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 77.92,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 23,
+        "n_cases": 38,
+        "share_pct": 0.59,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by ADMINISTRATION",
+          "Permit APPROVED by BUDGET OWNER",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Start trip",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 102.41,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 24,
+        "n_cases": 37,
+        "share_pct": 0.57,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by SUPERVISOR",
+          "Permit FINAL_APPROVED by DIRECTOR",
+          "Start trip",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 82.91,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 25,
+        "n_cases": 36,
+        "share_pct": 0.56,
+        "trace": [
+          "Start trip",
+          "End trip",
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 41.23,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 26,
+        "n_cases": 35,
+        "share_pct": 0.54,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by PRE_APPROVER",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Start trip",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration REJECTED by PRE_APPROVER",
+          "Declaration REJECTED by EMPLOYEE",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by PRE_APPROVER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 41.98,
+        "rejected_rate": 1.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 27,
+        "n_cases": 33,
+        "share_pct": 0.51,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit APPROVED by ADMINISTRATION",
+          "Permit APPROVED by BUDGET OWNER",
+          "Start trip",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration APPROVED by BUDGET OWNER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 25.79,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 28,
+        "n_cases": 33,
+        "share_pct": 0.51,
+        "trace": [
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by PRE_APPROVER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled",
+          "Start trip",
+          "End trip"
+        ],
+        "median_duration_d": 391.39,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 0.0
+      },
+      {
+        "rank": 29,
+        "n_cases": 33,
+        "share_pct": 0.51,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Start trip",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by PRE_APPROVER",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 59.07,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      },
+      {
+        "rank": 30,
+        "n_cases": 30,
+        "share_pct": 0.47,
+        "trace": [
+          "Permit SUBMITTED by EMPLOYEE",
+          "Permit FINAL_APPROVED by SUPERVISOR",
+          "Start trip",
+          "End trip",
+          "Declaration SUBMITTED by EMPLOYEE",
+          "Declaration APPROVED by ADMINISTRATION",
+          "Declaration FINAL_APPROVED by SUPERVISOR",
+          "Request Payment",
+          "Payment Handled"
+        ],
+        "median_duration_d": 104.61,
+        "rejected_rate": 0.0,
+        "has_permit_rate": 1.0
+      }
+    ]
+  }
+}

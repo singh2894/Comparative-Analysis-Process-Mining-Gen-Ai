@@ -1,0 +1,103 @@
+{
+  "backend": "chroma",
+  "results": [
+    {
+      "question": "Which activities or hand-overs appear to cause the largest delays?",
+      "retrieved": [
+        "international::declaration 143585",
+        "international::declaration 144523",
+        "international::declaration 143644",
+        "international::declaration 144996",
+        "international::declaration 146068",
+        "international::declaration 144113",
+        "international::declaration 144633",
+        "international::declaration 146407"
+      ],
+      "answer": "[MOCK LLM \u2014 set ANTHROPIC_API_KEY or OPENAI_API_KEY for real output]\nSystem role: You are a process-mining QA assistant. Answer the user's question STRICTLY using the supplied case excerpts. If the evidence is insufficient, say so.\nPrompt digest: Question: Which activities or hand-overs appear to cause the largest delays? Evidence (retrieved case excerpts): - [international::declaration 143585] Case declaration 143585\u2026\n\n1. Observation: variability between domestic and international declarations\n   suggests two distinct sub-processes that share early submission steps.\n2. Likely bottleneck: hand-over between 'Declaration SUBMITTED' and the\n   first supervisor approval \u2014 multi-day median wait.\n3. Compliance concern: a non-trivial share of international cases reach\n   'Payment Handled' without a 'Permit APPROVED' upstream.\n4. Recommendation: enforce permit-before-submission via a system rule and\n   add SLAs on supervisor inboxes; auto-route low-amount claims.\n"
+    },
+    {
+      "question": "Why do international declarations take longer than domestic ones?",
+      "retrieved": [
+        "domestic::declaration 97801",
+        "domestic::declaration 108468",
+        "domestic::declaration 118602",
+        "domestic::declaration 97899",
+        "domestic::declaration 141827",
+        "domestic::declaration 118374",
+        "domestic::declaration 141310",
+        "domestic::declaration 97889"
+      ],
+      "answer": "[MOCK LLM \u2014 set ANTHROPIC_API_KEY or OPENAI_API_KEY for real output]\nSystem role: You are a process-mining QA assistant. Answer the user's question STRICTLY using the supplied case excerpts. If the evidence is insufficient, say so.\nPrompt digest: Question: Why do international declarations take longer than domestic ones? Evidence (retrieved case excerpts): - [domestic::declaration 97801] Case declaration 97801 (domestic)\u2026\n\n1. Observation: variability between domestic and international declarations\n   suggests two distinct sub-processes that share early submission steps.\n2. Likely bottleneck: hand-over between 'Declaration SUBMITTED' and the\n   first supervisor approval \u2014 multi-day median wait.\n3. Compliance concern: a non-trivial share of international cases reach\n   'Payment Handled' without a 'Permit APPROVED' upstream.\n4. Recommendation: enforce permit-before-submission via a system rule and\n   add SLAs on supervisor inboxes; auto-route low-amount claims.\n"
+    },
+    {
+      "question": "What are the most common reasons cases get rejected and re-submitted?",
+      "retrieved": [
+        "domestic::declaration 97046",
+        "domestic::declaration 113123",
+        "domestic::declaration 102487",
+        "domestic::declaration 102049",
+        "domestic::declaration 122095",
+        "domestic::declaration 102177",
+        "domestic::declaration 114175",
+        "domestic::declaration 103576"
+      ],
+      "answer": "[MOCK LLM \u2014 set ANTHROPIC_API_KEY or OPENAI_API_KEY for real output]\nSystem role: You are a process-mining QA assistant. Answer the user's question STRICTLY using the supplied case excerpts. If the evidence is insufficient, say so.\nPrompt digest: Question: What are the most common reasons cases get rejected and re-submitted? Evidence (retrieved case excerpts): - [domestic::declaration 97046] Case declaration 97046\u2026\n\n1. Observation: variability between domestic and international declarations\n   suggests two distinct sub-processes that share early submission steps.\n2. Likely bottleneck: hand-over between 'Declaration SUBMITTED' and the\n   first supervisor approval \u2014 multi-day median wait.\n3. Compliance concern: a non-trivial share of international cases reach\n   'Payment Handled' without a 'Permit APPROVED' upstream.\n4. Recommendation: enforce permit-before-submission via a system rule and\n   add SLAs on supervisor inboxes; auto-route low-amount claims.\n"
+    },
+    {
+      "question": "Are there cases where payment was handled without proper permit approval?",
+      "retrieved": [
+        "international::declaration 42299",
+        "international::declaration 29730",
+        "international::declaration 57893",
+        "international::declaration 74849",
+        "international::declaration 83798",
+        "international::declaration 69787",
+        "international::declaration 31895",
+        "international::declaration 84749"
+      ],
+      "answer": "[MOCK LLM \u2014 set ANTHROPIC_API_KEY or OPENAI_API_KEY for real output]\nSystem role: You are a process-mining QA assistant. Answer the user's question STRICTLY using the supplied case excerpts. If the evidence is insufficient, say so.\nPrompt digest: Question: Are there cases where payment was handled without proper permit approval? Evidence (retrieved case excerpts): - [international::declaration 42299] Case declaration 42299\u2026\n\n1. Observation: variability between domestic and international declarations\n   suggests two distinct sub-processes that share early submission steps.\n2. Likely bottleneck: hand-over between 'Declaration SUBMITTED' and the\n   first supervisor approval \u2014 multi-day median wait.\n3. Compliance concern: a non-trivial share of international cases reach\n   'Payment Handled' without a 'Permit APPROVED' upstream.\n4. Recommendation: enforce permit-before-submission via a system rule and\n   add SLAs on supervisor inboxes; auto-route low-amount claims.\n"
+    },
+    {
+      "question": "Which user roles seem to be process bottlenecks?",
+      "retrieved": [
+        "domestic::declaration 137336",
+        "domestic::declaration 102464",
+        "domestic::declaration 127808",
+        "domestic::declaration 113462",
+        "domestic::declaration 107073",
+        "domestic::declaration 99069",
+        "domestic::declaration 115732",
+        "domestic::declaration 117374"
+      ],
+      "answer": "[MOCK LLM \u2014 set ANTHROPIC_API_KEY or OPENAI_API_KEY for real output]\nSystem role: You are a process-mining QA assistant. Answer the user's question STRICTLY using the supplied case excerpts. If the evidence is insufficient, say so.\nPrompt digest: Question: Which user roles seem to be process bottlenecks? Evidence (retrieved case excerpts): - [domestic::declaration 137336] Case declaration 137336 (domestic) lasted 13.0 days\u2026\n\n1. Observation: variability between domestic and international declarations\n   suggests two distinct sub-processes that share early submission steps.\n2. Likely bottleneck: hand-over between 'Declaration SUBMITTED' and the\n   first supervisor approval \u2014 multi-day median wait.\n3. Compliance concern: a non-trivial share of international cases reach\n   'Payment Handled' without a 'Permit APPROVED' upstream.\n4. Recommendation: enforce permit-before-submission via a system rule and\n   add SLAs on supervisor inboxes; auto-route low-amount claims.\n"
+    },
+    {
+      "question": "Are there suspicious self-approval or single-person hand-off patterns?",
+      "retrieved": [
+        "domestic::declaration 93041",
+        "domestic::declaration 94554",
+        "domestic::declaration 94782",
+        "domestic::declaration 94937",
+        "domestic::declaration 95350",
+        "domestic::declaration 95157",
+        "domestic::declaration 96530",
+        "domestic::declaration 89830"
+      ],
+      "answer": "[MOCK LLM \u2014 set ANTHROPIC_API_KEY or OPENAI_API_KEY for real output]\nSystem role: You are a process-mining QA assistant. Answer the user's question STRICTLY using the supplied case excerpts. If the evidence is insufficient, say so.\nPrompt digest: Question: Are there suspicious self-approval or single-person hand-off patterns? Evidence (retrieved case excerpts): - [domestic::declaration 93041] Case declaration 93041\u2026\n\n1. Observation: variability between domestic and international declarations\n   suggests two distinct sub-processes that share early submission steps.\n2. Likely bottleneck: hand-over between 'Declaration SUBMITTED' and the\n   first supervisor approval \u2014 multi-day median wait.\n3. Compliance concern: a non-trivial share of international cases reach\n   'Payment Handled' without a 'Permit APPROVED' upstream.\n4. Recommendation: enforce permit-before-submission via a system rule and\n   add SLAs on supervisor inboxes; auto-route low-amount claims.\n"
+    },
+    {
+      "question": "What would be the three highest-impact process automations?",
+      "retrieved": [
+        "domestic::declaration 113462",
+        "international::declaration 49141",
+        "international::declaration 20053",
+        "international::declaration 18500",
+        "international::declaration 33726",
+        "international::declaration 63081",
+        "international::declaration 20033",
+        "international::declaration 67830"
+      ],
+      "answer": "[MOCK LLM \u2014 set ANTHROPIC_API_KEY or OPENAI_API_KEY for real output]\nSystem role: You are a process-mining QA assistant. Answer the user's question STRICTLY using the supplied case excerpts. If the evidence is insufficient, say so.\nPrompt digest: Question: What would be the three highest-impact process automations? Evidence (retrieved case excerpts): - [domestic::declaration 113462] Case declaration 113462 (domestic)\u2026\n\n1. Observation: variability between domestic and international declarations\n   suggests two distinct sub-processes that share early submission steps.\n2. Likely bottleneck: hand-over between 'Declaration SUBMITTED' and the\n   first supervisor approval \u2014 multi-day median wait.\n3. Compliance concern: a non-trivial share of international cases reach\n   'Payment Handled' without a 'Permit APPROVED' upstream.\n4. Recommendation: enforce permit-before-submission via a system rule and\n   add SLAs on supervisor inboxes; auto-route low-amount claims.\n"
+    }
+  ]
+}

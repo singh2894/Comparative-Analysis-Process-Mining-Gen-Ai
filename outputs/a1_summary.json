@@ -1,0 +1,34 @@
+{
+  "domestic": {
+    "log": "domestic",
+    "n_cases": 10500,
+    "n_events": 56437,
+    "n_unique_activities": 17,
+    "n_unique_resources": 2,
+    "time_span": "2017-01-09 09:49:50+00:00  \u2192  2019-06-17 17:30:58+00:00",
+    "median_trace_len": 5.0,
+    "mean_trace_len": 5.374952380952381,
+    "median_duration_d": 7.33050925925926,
+    "mean_duration_d": 11.52555134479718,
+    "p90_duration_d": 20.112540509259258,
+    "rejection_rate": 0.1239047619047619,
+    "payment_rate": 0.9565714285714285,
+    "has_permit_rate": 0.0
+  },
+  "international": {
+    "log": "international",
+    "n_cases": 6449,
+    "n_events": 72151,
+    "n_unique_activities": 34,
+    "n_unique_resources": 2,
+    "time_span": "2016-10-05 00:00:00+00:00  \u2192  2020-05-10 00:00:00+00:00",
+    "median_trace_len": 10.0,
+    "mean_trace_len": 11.187936114126222,
+    "median_duration_d": 66.05503472222223,
+    "mean_duration_d": 86.4550494819036,
+    "p90_duration_d": 159.15480324074073,
+    "rejection_rate": 0.2721352147619786,
+    "payment_rate": 0.9593735462862459,
+    "has_permit_rate": 0.9305318654054893
+  }
+}
